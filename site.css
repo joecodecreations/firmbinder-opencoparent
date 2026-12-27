@@ -114,14 +114,14 @@ h1 span svg{position:absolute;left:-3%;width:106%;height:.14em;bottom:.04em;fill
 .plans article:first-child{background:var(--pine);color:white;border-color:var(--pine)}
 .plan-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:14px;min-height:40px}
 .plan-head strong{font-size:32px;line-height:1;letter-spacing:-.045em;color:#ffdc91}
-.plan-head svg{height:30px;width:30px;color:var(--teal)}
+.plans article+article .plan-head strong{color:var(--teal)}
 .plans article:first-child p{color:#daebe6}
 .plans ul{padding:26px 0 0;border-top:1px solid #d7e1d9;margin:26px 0 0;list-style:none;display:grid;gap:15px;font-size:16px}
 .plans article:first-child ul{border-color:#ffffff38}
 .plans li{display:flex;gap:11px;align-items:flex-start}
 .plans li svg{margin-top:3px;color:var(--teal);stroke-width:2.5}
 .plans article:first-child li svg{color:#a5dfcc}
-.plans small{display:block;margin-top:20px;color:var(--muted);font-size:14px}
+.plans .access{display:inline-flex;align-items:center;gap:7px;margin-top:22px;color:var(--teal);font-size:16px;font-weight:650;text-decoration:underline;text-underline-offset:4px}
 .faq{display:grid;grid-template-columns:.8fr 1.35fr;gap:6%;max-width:1120px}
 .faq a,.copy p a{color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .faq a svg,.foot-bottom svg{width:1em;height:1em}
